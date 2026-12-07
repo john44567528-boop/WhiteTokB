@@ -1,0 +1,15 @@
+{
+  "badges": [
+    {
+      "id": "example",
+      "users": ["ВСТАВЬТЕ_СЮДА_ЧИСЛОВОЙ_ID_ТИКТОКА"],
+      "image": "example.png",
+      "title": "Example badge",
+      "title_ru": "Пример бейджа",
+      "text": "This is a test badge from badges.json",
+      "text_ru": "Это тестовый бейдж из файла badges.json",
+      "button": "OK",
+      "button_ru": "Понятно"
+    }
+  ]
+}
